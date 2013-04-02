@@ -1,3 +1,11 @@
+### What happened to the website?
+
+It was decided to migrate from the previous combination of services (tracker, wiki, etc.) hosted on a colocated server and Gitorious to GitHub. GitHub is shiny and offers most of the features we need, while requiring less administrative work.
+
+### What about Gitorious, now?
+
+The repositories on Gitorious are deprecated, and all development has moved to GitHub. While, all other things being equal, we would prefer the completely open-source Gitorious to the mostly closed-source GitHub, all other things are not equal. GitHub offers the features we need and isn't plagued with the performance issues we've encountered on Gitorious.
+
 ### I'm getting errors about memory limits being reached?
 
 The most common cause of memory issues is a file (or files) with corrupt or malformed tags.  Enable logging to find the file causing the issue.
