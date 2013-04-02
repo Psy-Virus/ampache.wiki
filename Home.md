@@ -1,1 +1,3 @@
-Welcome to the ampache wiki!
+## Information
+
+* [Frequently Asked Questions](FAQ)
