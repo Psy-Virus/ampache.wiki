@@ -27,3 +27,13 @@ Whichever method you choose, place the extracted source tree somewhere served by
 Assuming your web stack is set up properly and you chose the standard web path, [this link](http://localhost/ampache/) should now take you to the first step of the online installer. If you set things up in a non-standard way, navigate to your chosen install root manually.
 
 ![Installation screenshot](images/ampache_installation_01.png)
+
+Select a language and press "Start Installation".
+
+![Installation screenshot](images/ampache_installation_02.png)
+
+![Installation screenshot](images/ampache_installation_03.png)
+
+![Installation screenshot](images/ampache_installation_04.png)
+
+![Installation screenshot](images/ampache_installation_05.png)
