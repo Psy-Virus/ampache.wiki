@@ -9,6 +9,7 @@
 Ampache has extensive logging that is disabled in the default configuration, but is very helpful when you encounter issues.
 
 To set up logging, you should modify three variables in config/ampache.cfg.php:
+
     debug = "true"
     debug_level = 5
     log_path = /var/log/ampache
