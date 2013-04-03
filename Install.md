@@ -42,7 +42,7 @@ Fill out the form with the configuration information. You will need to re-enter 
 
 ![Installation screenshot](images/ampache_installation_04.png)
 
-Once the config file is in place, the two checks on this page should show up in green. The most common issue at this point is attempting to use a blank database password; since this is a crazy thing to do, Ampache's sanity check of the config file will fail.
+Once the config file is in place the two checks on this page should show up in green. The most common issue at this point is attempting to use a blank database password; since this is a crazy thing to do, Ampache's sanity check of the config file will fail.
 
 ![Installation screenshot](images/ampache_installation_05.png)
 
