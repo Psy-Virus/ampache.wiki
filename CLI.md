@@ -1,0 +1,38 @@
+## Command line tools
+
+Ampache ships with several scripts designed to be run from the command line which can be used to automate common management tasks.  They are located in the bin/ directory of the distribution.  To run them, you should be able to do `php <path to script> [options...]` in your favourite terminal environment. There are other, unmaintained scripts in the bin directory that are not documented here and should be approached with caution.
+
+### bin/catalog_update.inc
+
+Tool for updating catalogs. You might consider running it from `cron`.
+
+    Usage: catalog_update.inc [CATALOG NAME] [-c|-v|-a|-g|-t]
+            Default behavior is to do all
+    -c      Clean Catalogs
+    -v      Verify Catalogs
+    -a      Add to Catalogs
+    -g      Gather Art
+
+### bin/print_tags.inc
+
+Given a file, this script will run through Ampache's metadata gathering process then print out both the raw and processed results. Very useful for troubleshooting metadata problems.
+
+### bin/install/install_db.inc
+
+    Usage: install_db.inc [options]
+            -U, --database-user                     MySQL Admin User
+            -P, --database-password                 MySQL Admin Password
+            -h, --database-host                     MySQL Hostname
+            -d, --database-name                     MySQL Database Name
+            -u, --ampache-database-user             MySQL Application Username
+            -p, --ampache-database-pass             MySQL Application Password
+            -w, --webpath                           Web path
+            -f, --force                             Force installation
+
+### bin/install/update_db.inc
+
+With no options, displays whether the database requires schema updates.  To actually do the updates, run it with `-u`.
+
+### bin/install/add_user.inc
+
+    Usage: add_user.inc -u <username> [ -l <access level> ] [ -p <password ] [ -e <email> ] [ -n <name> ]
