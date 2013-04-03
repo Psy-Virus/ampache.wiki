@@ -1,10 +1,10 @@
 ## Prerequisites
 
-This document assumes that you have installed and configured all prerequisites listed in the [README](README.md).
+This document assumes that you have installed and configured all prerequisites listed in the README.
 
 ## Download
 
-Release tarballs are available [here](tags). Versions older than 3.6alpha3 are completely unsupported; depending on the feature and how recently it's changed, support might only be available for git HEAD.
+Release tarballs are available [here](https://github.com/ampache/ampache/tags). Versions older than 3.6alpha3 are completely unsupported; depending on the feature and how recently it's changed, support might only be available for git HEAD.
 
 Management of your deployment can be much easier if you use a git checkout rather than a tarball.
 
