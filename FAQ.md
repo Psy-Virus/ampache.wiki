@@ -23,3 +23,14 @@ All supported versions now have an additional constraint based on unique IDs fro
 ### Is there any way to browse songs based on the underlying directory structure?
 
 No. However, with the filename metadata source you can use the directory and filename structure as the authoritative metadata that's imported into Ampache's database, then browse it using the normal methods.
+
+### I lost my admin password?
+
+You can temporarily disable authentication and reset the password. To do this, you should modify two variables in config/ampache.cfg.php:
+
+    use_auth = "false"
+    default_auth_level = "admin"
+
+Don't forget to change them back after you've used the admin panel to reset the password!
+
+Another option is to create a new admin account using the [command line tools](CLI)
