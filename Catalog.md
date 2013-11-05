@@ -1,7 +1,7 @@
 # Catalog
 ## Creating a Catalog
 
-Catalogs are the core of Ampache. They are a logical container for all of your music files and other records. There are two main types of catalogs currently in Ampache, Remote and Local. [Remote catalogs](../configuration/XML-RPC) are only for use with XML-RPC and reference other Ampache servers. Local catalogs reference a base directory on the local file system of the server. To create your first Catalog login to Ampache as an administrator and go to the Admin Menu and click on _Add a Catalog_
+Catalogs are the core of Ampache. They are a logical container for all of your music files and other records. There are two main types of catalogs currently in Ampache, Remote and Local. [Remote catalogs](XML-RPC) are only for use with XML-RPC and reference other Ampache servers. Local catalogs reference a base directory on the local file system of the server. To create your first Catalog login to Ampache as an administrator and go to the Admin Menu and click on _Add a Catalog_
 
 ## Local Catalog Settings
 
@@ -34,9 +34,9 @@ This is intentional as you don't want to run a verify on files that are going to
 
 ## Troubleshooting a Catalog Build
 
-**Always Enable [Logging](../Troubleshooting#Enable-Logging) when troubleshooting your catalog**
+**Always Enable [Logging](Troubleshooting#Enable-Logging) when troubleshooting your catalog**
 
-Ampache's catalog builds are done in such a way that even if it breaks in the middle of any one of the operations your Catalog is still perfectly intact. So, even if you encounter an error do not worry! If you are having trouble getting your tags recognized correctly by Ampache, or are confused as to why Ampache interrupted something as it did visit [Tag Reading / Meta Information](../configuration/Tag-Reading). The three most common causes of issues during a catalog build are:
+Ampache's catalog builds are done in such a way that even if it breaks in the middle of any one of the operations your Catalog is still perfectly intact. So, even if you encounter an error do not worry! If you are having trouble getting your tags recognized correctly by Ampache, or are confused as to why Ampache interrupted something as it did visit [Tag Reading / Meta Information](Tag-Reading). The three most common causes of issues during a catalog build are:
 
 ### Permissions
 
@@ -67,7 +67,7 @@ Accessing shared folders and drives is possible, but requires a little work to g
 
 ### Damaged Files
 
-Getid3() should never take up more then 32MB of ram if it is working correctly, however every now and then it stumbles upon a file it can't parse correctly and uses a very large amount of Ram, and appears to hang the catalog process. The only way to solve this is to either re-encode/re-tagging the file in question or simply remove it from your collection. To figure out which file is causing the problem [enable logging](../Troubleshooting#Enable-Logging) and look for the last file processed. 
+Getid3() should never take up more then 32MB of ram if it is working correctly, however every now and then it stumbles upon a file it can't parse correctly and uses a very large amount of Ram, and appears to hang the catalog process. The only way to solve this is to either re-encode/re-tagging the file in question or simply remove it from your collection. To figure out which file is causing the problem [enable logging](Troubleshooting#Enable-Logging) and look for the last file processed. 
 
 You can also use a varity of external tools to autmatically check and repair your files.
 
