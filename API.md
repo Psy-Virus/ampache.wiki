@@ -1,6 +1,6 @@
 # Ampache's API
 
-Ampache has an open, published API that can allow 3rd party applications to integrate with the music, meta-data, and album art held by Ampache. The primary use for this API is to expose your Ampache server to mobile devices while maintaining a native and fully functional client without having to rely on a web browser. Full documentation for developers on Ampache's API can be found at [XML-API Development](../development/XML-API)
+Ampache has an open, published API that can allow 3rd party applications to integrate with the music, meta-data, and album art held by Ampache. The primary use for this API is to expose your Ampache server to mobile devices while maintaining a native and fully functional client without having to rely on a web browser. Full documentation for developers on Ampache's API can be found at [XML-API Development](XML-API)
 
 ## Enabling use of the API
 The API is disabled out of the box in versions earlier Ampache 3.5.4. You will need to make a few modifications to the default Ampache configuration. 
@@ -15,6 +15,6 @@ Is set in your config file. If you have upgraded Ampache from a version before 3
 Troubleshooting:
  * The 3.5.x and newer APIs use your web interface username and password. If you have recently upgraded from Ampache 3.4.x you will need to log into the web interface and reset your password before the API will work.
 
- * If you recieve an ACL error it is because your Ampache install is either missing the API/RPC [Access Control List](ACL) or the IP you are accessing from is outside the currently defined ACL. Verify your ACLs and, if needed [enable logging](../Troubleshooting#Enable-Logging) to get more detailed debug information.
+ * If you recieve an ACL error it is because your Ampache install is either missing the API/RPC [Access Control List](ACL) or the IP you are accessing from is outside the currently defined ACL. Verify your ACLs and, if needed [enable logging](Troubleshooting#Enable-Logging) to get more detailed debug information.
 
  * It's possible that an ACL error is an erroneous error message, particularly in regard to Amarok.  Amarok fails because your RPC version is too old, but doesn't report it.  It then attempts to get through the ACL and you get the ACL message not because the ACL itself is failing, but your client cannot connect do to the previous Version Too Old.  Amarok only reports the last error it got, not the first.
