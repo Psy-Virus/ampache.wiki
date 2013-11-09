@@ -4,7 +4,7 @@ You can remotely connect one more more Ampache servers to one or more other Ampa
 
 ## What to setup first.
 
-Ampache's Access Lists are by default //Deny From All// this means if we enable //access_control// without defining any ACL's we will be locked out of our own Ampache install. First we should create the ACL (Access Control List) on both servers. 
+Ampache's Access Lists are by default _Deny From All_ this means if we enable _access_control_ without defining any ACL's we will be locked out of our own Ampache install. First we should create the ACL (Access Control List) on both servers. 
 
 **Configure the ACL's on the server side.**
   * Login as administrator and use the menu to browse to the access-list setup.
