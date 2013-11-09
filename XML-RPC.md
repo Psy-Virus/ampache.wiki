@@ -1,6 +1,6 @@
 # Ampache Remote Catalogs
 
-You can remotely connect one more more Ampache servers to one or more other Ampache servers. This is accomplished using XML-RPC. The below documentation will walk you through configuring two Ampache installs and connecting one to the other. This functionality is disabled by default. 
+You can remotely connect one more more Ampache servers to one or more other Ampache servers. This is accomplished using API-RPC. The below documentation will walk you through configuring two Ampache installs and connecting one to the other. This functionality is disabled by default. 
 
 ## What to setup first.
 
@@ -44,14 +44,14 @@ Interface Access | View | All | Web Interface | 0.0.0.0 | 255.255.255.255
   * What we created just now is an ACL that allows interface access from all possible ip addresses, not bound to any user. 
   * Click _Add Entry_.
 
-**XML-RPC Access List**
+**API-RPC Access List**
 
 Name | Level | User | ACL Type | Start Address | End Address
 :--: | :--: | :--: | :--: | :--: | :--:
-XML-RPC %Remote Servername% | Read/Write | %User Account% | XML-RPC | "Remote Server Ip" | "Remote Server Ip"
+API-RPC %Remote Servername% | Read/Write | %User Account% | API-RPC | "Remote Server Ip" | "Remote Server Ip"
 
   * Click _Create ACL_.
-  * What we created just now is an ACL that allows XML-RPC access from one ip address and secured by a shared secret.
+  * What we created just now is an ACL that allows API-RPC access from one ip address and secured by a shared secret.
 
 **Configure the ACL's on the remote side.**
   * Login as administrator and use the menu to browse to the access-list setup.
@@ -79,25 +79,25 @@ Interface Access | View | All | Web Interface | 0.0.0.0 | 255.255.255.255
   * What we created just now is an ACL that allows interface access from all possible ip addresses, not bound to any user. 
   * Click _Add Entry_.
 
-**XML-RPC Access List**
+**API-RPC Access List**
 
 Name | Level | User | ACL Type | Start Address | End Address
 :--: | :--: | :--: | :--: | :--: | :--:
-XML-RPC %Remote Servername% | View | %User Account% | XML-RPC | 0.0.0.0 | 255.255.255.255
+API-RPC %Remote Servername% | Read/Write | %User Account% | API-RPC | 0.0.0.0 | 255.255.255.255
 
   * Click _Create ACL_.
-  * What we created just now is an ACL that allows XML-RPC access from one ip address and secured by a shared secret.
+  * What we created just now is an ACL that allows API-RPC access from one ip address and secured by a shared secret.
 
 ## Config requirements for the "SERVER" and "REMOTE"
 
-Last but not least we have to enable few settings in the ampache.cfg.php file on both servers. The settings below are required when you want to use XML-RPC and ampache.
+Last but not least we have to enable few settings in the ampache.cfg.php file on both servers. The settings below are required when you want to use API-RPC and ampache.
 
 ```
   ; Use Access List
   ; Toggle this on if you want ampache to pay attention to the access list
-  ; and only allow streaming/downloading/xml-rpc from known hosts by default
-  ; xml-rpc will not working without this on.
-  ; DEFAULT: false
+  ; and only allow streaming/downloading/api-rpc from known hosts by default
+  ; api-rpc will not working without this on.
+  ; DEFAULT: true
   access_control  = "true"
 ```
 
@@ -117,7 +117,7 @@ Login as administrator at the REMOTE and use the menu to browse to the catalog s
 
 Catalog Name | Path | Catalog Type | Remote Catalog Username | Remote Catalog Password
 :--: | :--: | :--: | :--: | :--:
-XML-RPC %Remote Servername% | http://127.0.0.2/ampache | Remote | %User Account% | %User Account Password%
+API-RPC %Remote Servername% | http://127.0.0.2/ampache | Remote | %User Account% | %User Account Password%
 
 The rest of the option can be set as wished. They do not influence the working of the catalog.
 
