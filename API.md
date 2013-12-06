@@ -24,6 +24,7 @@ Your Ampache server can be accessed through SubSonic API but there is some prere
  * You must enable _SubSonic Backend_ in System settings.
  * Default configuration is for Apache web server, you have to adapt /rest/.htaccess script for your web server if you're not using Apache
  * Url rewriting Apache mod must be enabled
+ * Access control and XML-API must be enabled
 
 Once these prerequisites matched, the best test is to open http://localhost/ampache/rest/ping.view page with your browser and see the output.
 You should get the following XML response:
@@ -39,4 +40,4 @@ Your Ampache server can be accessed through Plex API but there is some prerequis
  * Default configuration is for Apache web server, you have to adapt /plex/.htaccess script for your web server if you're not using Apache
  * Url rewriting Apache mod must be enabled
  * You have to setup a dedicated Virtual Host for Plex backend pointing to /plex subdirectory, and maybe listen on port 32400 depending the client you're using
- * There is currently no myPlex support. It is recommended to enable Plex Backend on local Ampache instance only.
+ * There is currently no myPlex support (so no authentication at all). It is recommended to enable Plex Backend on local Ampache instance only.
