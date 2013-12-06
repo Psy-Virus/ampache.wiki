@@ -18,3 +18,25 @@ Troubleshooting:
  * If you recieve an ACL error it is because your Ampache install is either missing the API/RPC [Access Control List](ACL) or the IP you are accessing from is outside the currently defined ACL. Verify your ACLs and, if needed [enable logging](Troubleshooting#Enable-Logging) to get more detailed debug information.
 
  * It's possible that an ACL error is an erroneous error message, particularly in regard to Amarok.  Amarok fails because your RPC version is too old, but doesn't report it.  It then attempts to get through the ACL and you get the ACL message not because the ACL itself is failing, but your client cannot connect do to the previous Version Too Old.  Amarok only reports the last error it got, not the first.
+
+# SubSonic API
+Your Ampache server can be accessed through SubSonic API but there is some prerequisite for that:
+ * You must enable _SubSonic Backend_ in System settings.
+ * Default configuration is for Apache web server, you have to adapt /rest/.htaccess script for your web server if you're not using Apache
+ * Url rewriting Apache mod must be enabled
+
+Once these prerequisites matched, the best test is to open http://localhost/ampache/rest/ping.view page with your browser and see the output.
+You should get the following XML response:
+```xml
+<subsonic-response version="1.10.1" status="failed">
+    <error code="10" message="Required parameter is missing."/>
+</subsonic-response>
+```
+
+# Plex API
+Your Ampache server can be accessed through Plex API but there is some prerequisite for that:
+ * You must enable _Plex Backend_ in System settings.
+ * Default configuration is for Apache web server, you have to adapt /plex/.htaccess script for your web server if you're not using Apache
+ * Url rewriting Apache mod must be enabled
+ * You have to setup a dedicated Virtual Host for Plex backend pointing to /plex subdirectory, and maybe listen on port 32400 depending the client you're using
+ * There is currently no myPlex support. It is recommended to enable Plex Backend on local Ampache instance only.
