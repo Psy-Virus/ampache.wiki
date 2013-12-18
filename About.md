@@ -1,13 +1,19 @@
 ## Ampache-doped...
 
-  * is a fork from Ampache which is kinda awesome but not maintained anymore (or at least not as it's supposed to be).
+  * is a fork from Ampache which is not maintained anymore (or at least not as it's supposed to be).
   * has been started by Afterster and SUTJael in order to rewrite/update all things missing/broken in Ampache.
   * is built for community: always opened to discussion / features proposal. Don't hesitate to help us.
-  * do not use JAVA at all (your system resources will thank you :))
+  * uses only PHP/CSS.
+  * a solution for accessing your music/video clip collection from any device.
 
-## Ampache is(was)...
+## Few functionalities...
 
-  * a solution for accessing your music/video clip collection from any computer with internet access.
+  * HTML5 and/or Flash web players (embedded or popup)
+  * Subsonic backend (any subsonic client can play Ampache content transparently)
+  * Plex backend (works only with servers without MyPlex authentication)
+  * [Localplay](Localplay) [MPD](MPD), Stream, Democratic
+  * 
+
   * a back-end for supplying the player of your choice (with http streaming support) with all of your music.
   * both a front-end and back-end for various [Localplay](Localplay) options meaning you can use Ampache to control [MPD](MPD) as well as supply [MPD](MPD) with the music it is to play.
 
