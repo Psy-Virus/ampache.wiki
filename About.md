@@ -21,7 +21,7 @@
   * [Get song lyrics from ChartLyrics and LyricsWiki](Lyrics)
   * [Import metadata from MusicBrainz](MusicBrainz)
   * [Get similar artists/biography/pictures asynchonously from Last.FM](Last.FM)
-  * [Transcoding](Transcode)(Live transcoding fully configurable using ffmpeg, avconv, neatokeen or any other command)
+  * [Transcoding](Transcode) (Live transcoding fully configurable using ffmpeg, avconv, neatokeen or any other command)
   * ...
 
 ## Ampache-doped is not...
