@@ -8,16 +8,22 @@
 
 ## Few functionalities...
 
-  * HTML5 and/or Flash web players (embedded or popup)
-  * Subsonic backend (any subsonic client can play Ampache content transparently)
-  * Plex backend (works only with servers without MyPlex authentication)
-  * [Localplay](Localplay) [MPD](MPD), Stream, Democratic
-  * 
+  * [WebPlayer] (HTML5 and/or Flash web players) (embedded or popup)
+  * [SubsonicBackend] (Subsonic backend) (any subsonic client can play Ampache content transparently)
+  * [PlexBackend] (Plex backend) (works only with servers without MyPlex authentication)
+  * [Localplay](Localplay for Httpq/MPD/VLC/XBMC), [Stream](Stream), [Democratic](Democratic)
+  * [LiveStream](Live streams/Radio)
+  * [SubsonicCatolog](Subsonic remote catalog) (you can import musics coming from an existing Subsonic instance)
+  * [DropboxCatolog](Dropbox remote catalog)
+  * [SoundcloudCatolog](Soundcloud remote catalog)
+  * [GoogleMusicCatolog](GoogleMusic remote catalog)
+  * [AmpacheCatolog](Another Ampache instance remote catalog)
+  * [Lyrics](Get song lyrics from ChartLyrics and LyricsWiki)
+  * [MusicBrainz](Import metadata from MusicBrainz)
+  * [Last.FM](Get similar artists/biography/pictures asynchonously from Last.FM)
+  * [Transcode](Live transcoding fully configurable using ffmpeg, avconv, neatokeen or any other command)
+  * ...
 
-  * a back-end for supplying the player of your choice (with http streaming support) with all of your music.
-  * both a front-end and back-end for various [Localplay](Localplay) options meaning you can use Ampache to control [MPD](MPD) as well as supply [MPD](MPD) with the music it is to play.
+## Ampache-doped is not...
 
-## Ampache isn't...
-
-  * a media converter. Ampache is designed to keep your media accessible to play anywhere, it doesn't provide options to convert between formats unless [transcoding](Transcoding) is required to play in your player of choice.
-  * a universal player. Ampache doesn't use codecs. It simply streams the music to your player. If set up properly, it can convert music on the fly in case you use a player that doesn't read a specific format.  For instance, if your player doesn't support FLAC, Ampache can [transcode](Transcoding) it on the fly to mp3 or any other format.
+  * an universal player. Ampache doesn't use codecs. It simply streams the music to your player. If set up properly, it can convert music on the fly in case you use a player that doesn't read a specific format.  For instance, if your player doesn't support FLAC, Ampache can [Transcode](Transcode) it on the fly to mp3 or any other format.
