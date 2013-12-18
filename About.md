@@ -8,20 +8,20 @@
 
 ## Few functionalities...
 
-  * [WebPlayer] (HTML5 and/or Flash web players) (embedded or popup)
-  * [SubsonicBackend] (Subsonic backend) (any subsonic client can play Ampache content transparently)
-  * [PlexBackend] (Plex backend) (works only with servers without MyPlex authentication)
-  * [Localplay](Localplay for Httpq/MPD/VLC/XBMC), [Stream](Stream), [Democratic](Democratic)
-  * [LiveStream](Live streams/Radio)
-  * [SubsonicCatolog](Subsonic remote catalog) (you can import musics coming from an existing Subsonic instance)
-  * [DropboxCatolog](Dropbox remote catalog)
-  * [SoundcloudCatolog](Soundcloud remote catalog)
-  * [GoogleMusicCatolog](GoogleMusic remote catalog)
-  * [AmpacheCatolog](Another Ampache instance remote catalog)
-  * [Lyrics](Get song lyrics from ChartLyrics and LyricsWiki)
-  * [MusicBrainz](Import metadata from MusicBrainz)
-  * [Last.FM](Get similar artists/biography/pictures asynchonously from Last.FM)
-  * [Transcode](Live transcoding fully configurable using ffmpeg, avconv, neatokeen or any other command)
+  * [Web Player](WebPlayer) (HTML5 and/or Flash web players) (embedded or popup)
+  * [Subsonic Backend](SubsonicBackend) (any subsonic client can play Ampache content transparently)
+  * [Plex Backend](PlexBackend) (works only with servers without MyPlex authentication)
+  * [Localplay for Httpq/MPD/VLC/XBMC](Localplay), [Stream](Stream), [Democratic](Democratic)
+  * [Live streams/Radio](LiveStream)
+  * [Subsonic remote catalog](SubsonicCatalog) (you can import musics coming from an existing Subsonic instance)
+  * [Dropbox remote catalog](DropboxCatalog)
+  * [Soundcloud remote catalog](SoundCloudCatalog)
+  * [GoogleMusic remote catalog](GoogleMusicCatalog)
+  * [Another Ampache instance remote catalog](AmpacheCatalog)
+  * [Get song lyrics from ChartLyrics and LyricsWiki](Lyrics)
+  * [Import metadata from MusicBrainz](MusicBrainz)
+  * [Get similar artists/biography/pictures asynchonously from Last.FM](Last.FM)
+  * [Transcoding](Transcode)(Live transcoding fully configurable using ffmpeg, avconv, neatokeen or any other command)
   * ...
 
 ## Ampache-doped is not...
