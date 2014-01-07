@@ -28,9 +28,10 @@ If you use Nginx, htaccess is not read. You must add this lines in you VHost fil
 ```nginx
 if ( !-d $request_filename ) {
 	rewrite ^/rest/(.*)\.view$ /rest/index.php?action= last;
-	}
-	location /rest/ {
-		limit_except GET POST HEAD {
+}
+
+location /rest/ {
+	limit_except GET POST HEAD {
 		deny all;
 	}
 }
