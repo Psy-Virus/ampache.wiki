@@ -27,11 +27,11 @@ Your Ampache server can be accessed through SubSonic API but there is some prere
 If you use Nginx, htaccess is not read. You must add this lines in you VHost file:
 ```nginx
 if ( !-d $request_filename ) {
-	rewrite ^/rest/(.*)\.view$ /rest/index.php?action= last;
+	rewrite ^/rest/(.*)\.view$ /rest/index.php?action=$1 last;
 }
 
 location /rest/ {
-	limit_except GET POST HEAD {
+	limit_except GET POST {
 		deny all;
 	}
 }
