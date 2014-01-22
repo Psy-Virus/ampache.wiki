@@ -25,6 +25,7 @@ Your Ampache server can be accessed through SubSonic API but there is some prere
  * Default configuration is for Apache web server, you have to adapt /rest/.htaccess script for your web server if you're not using Apache
  * Url rewriting Apache mod must be enabled and your Apache configuration must allow configuration override (AllowOverride all).
 If you use Nginx, htaccess is not read. You must add this lines in you VHost file:
+
 ```nginx
 if ( !-d $request_filename ) {
 	rewrite ^/rest/(.*)\.view$ /rest/index.php?action=$1 last;
@@ -36,6 +37,7 @@ location /rest/ {
 	}
 }
 ```
+
  * Access control and XML-API must be enabled
  * To not break few clients, Authorization header should be passed (some Apache module can remove this header for security reason). To be sure, please add the following directive in your Apache configuration : ``SetEnvIf Authorization "(.*)" HTTP_AUTHORIZATION=$1``
 
