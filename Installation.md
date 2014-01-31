@@ -23,6 +23,62 @@ Whichever method you choose, place the extracted source tree somewhere served by
     tar -xvzf master.tar.gz
     mv master /var/www/html/ampache
 
+## Web server configuration
+#### Apache
+Ampache is developed to work instantly with Apache without additional configuration except setting up a regular vhost.
+#### Nginx
+Working Nginx configuration sample for Ampache
+```
+server {
+   listen   80;
+   server_name FQDN;
+   charset utf-8;
+
+   root PATH;
+   index index.php;
+
+   if ( !-d $request_filename ) {
+      rewrite ^/rest/(.*).view$ /rest/index.php?action=$1 last;
+      rewrite ^/rest/fake/(.+)$ /play/$1 last;
+   }
+
+   if ( !-d $request_filename ) {
+      rewrite ^/plex/(.*)$ /plex/index.php?action=$1 last;
+   }
+
+   location /rest {
+      limit_except GET POST {
+         deny all;
+      }
+   }
+
+   location /plex {
+      limit_except GET POST {
+         deny all;
+      }
+   }
+
+   location ^~ /bin/ {
+      deny all;
+      return 403;
+   }
+
+   location ^~ /config/ {
+      deny all;
+      return 403;
+   }
+
+   location / {
+      limit_except GET POST HEAD{
+         deny all;
+      }
+   }
+
+   location ~ ^/.*.php {
+    # PHP config...
+   }
+}
+```
 ## Web-based Installer
 
 Assuming your web stack is set up properly and you chose the standard web path, [this link](http://localhost/ampache/) should now take you to the first step of the online installer. If you set things up in a non-standard way, navigate to your chosen install root manually.
