@@ -22,6 +22,9 @@ Start a specific channel and stream the same music to several clients. Ideal to 
     -c {CHANNEL ID}      Channel id to start
     -p {PORT}            Listening port, default get an available port automatically
     -v                   Verbose
+### bin/print_tags.inc
+
+Given a file, this script will run through Ampache's metadata gathering process then print out both the raw and processed results. Very useful for troubleshooting metadata problems.
 
 ### bin/websocket_run.inc
 
@@ -30,10 +33,6 @@ Run the Ampache WebSocket server (necessary for Broadcasts and remote control We
     Usage: websocket_run.inc [-p {PORT}|-v]
     -p {PORT}            Listening port, default 8100
     -v                   Verbose
-
-### bin/print_tags.inc
-
-Given a file, this script will run through Ampache's metadata gathering process then print out both the raw and processed results. Very useful for troubleshooting metadata problems.
 
 ### bin/install/install_db.inc
 
