@@ -52,4 +52,4 @@ With no options, displays whether the database requires schema updates.  To actu
 
 ### bin/install/add_user.inc
 
-    Usage: add_user.inc -u <username> [ -l <access level> ] [ -p <password ] [ -e <email> ] [ -n <name> ]
+    Usage: add_user.inc -u <username> [ -l <access level> ] [ -p <password ] [ -e <email> ] [ -w <website> ] [ -n <name> ]
