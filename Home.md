@@ -24,6 +24,9 @@
   * [VLC](wiki/VLC)
  * [Democratic Playback](wiki/Democratic)
  * [Web player](wiki/Web-Player)
+ * [Missing Albums](wiki/Missing-Albums)
+ * [Channels](wiki/Channels)
+ * [Broadcasts](wiki/Broadcasts)
  * [UPnP / DLNA](wiki/Coherence)
 
 ## Theming
