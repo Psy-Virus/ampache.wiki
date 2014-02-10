@@ -16,11 +16,18 @@ Tool for updating catalogs. You might consider running it from `cron`.
 
 ### bin/channel_run.inc
 
-Start a specific channel and stream the same music to several clients.
+Start a specific channel and stream the same music to several clients. Ideal to host a web radio.
 
-    Usage: catalog_channel_run.inc [-c {CHANNEL ID}|-p {PORT}|-v]
+    Usage: channel_run.inc [-c {CHANNEL ID}|-p {PORT}|-v]
     -c {CHANNEL ID}      Channel id to start
     -p {PORT}            Listening port, default get an available port automatically
+    -v                   Verbose
+
+### bin/websocket_run.inc
+
+Run the Ampache WebSocket server (necessary for Broadcasts and remote control Web Player features).
+    Usage: websocket_run.inc [-p {PORT}|-v]
+    -p {PORT}            Listening port, default 8100
     -v                   Verbose
 
 ### bin/print_tags.inc
