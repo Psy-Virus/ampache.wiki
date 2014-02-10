@@ -14,6 +14,15 @@ Tool for updating catalogs. You might consider running it from `cron`.
     -a      Add to Catalogs
     -g      Gather Art
 
+### bin/channel_run.inc
+
+Start a specific channel and stream the same music to several clients.
+
+    Usage: catalog_channel_run.inc [-c {CHANNEL ID}|-p {PORT}|-v]
+    -c {CHANNEL ID}      Channel id to start
+    -p {PORT}            Listening port, default get an available port automatically
+    -v                   Verbose
+
 ### bin/print_tags.inc
 
 Given a file, this script will run through Ampache's metadata gathering process then print out both the raw and processed results. Very useful for troubleshooting metadata problems.
