@@ -13,7 +13,11 @@ ProxyPassReverse /ws ws://127.0.0.1:8100 retry=0
 ProxyRequests off
 ProxyTimeout 15
 ```
-## Run
+## General configuration
 
+### Apache settings
+websocket_address = "ws://localhost/ws"
+
+### Run
 `php bin/websocket_run.inc -p 8100 > /dev/null &`
 
