@@ -1,0 +1,16 @@
+# Broadcasts
+
+## How it works
+
+## Prerequisites
+libevent
+
+## Apache configuration
+Apache doesn't support WebSocket properly.
+```
+ProxyPass /ws ws://127.0.0.1:8100 retry=0
+ProxyPassReverse /ws ws://127.0.0.1:8100 retry=0
+ProxyRequests off
+ProxyTimeout 15
+```
+
