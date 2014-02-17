@@ -54,5 +54,21 @@ Your Ampache server can be accessed through Plex API but there is some prerequis
  * You must enable _Plex Backend_ in System settings.
  * Default configuration is for Apache web server, you have to adapt /plex/.htaccess script for your web server if you're not using Apache
  * Url rewriting Apache mod must be enabled
- * You have to setup a dedicated Virtual Host for Plex backend pointing to /plex subdirectory, and maybe listen on port 32400 depending the client you're using
- * There is currently no myPlex support (so no authentication at all). It is recommended to enable Plex Backend on local Ampache instance only.
+ * You have to setup a dedicated Virtual Host for Plex backend pointing to /plex subdirectory, and listen on port 32400 (recommended). Vhost example:
+```
+<VirtualHost *:32400>
+    DocumentRoot /var/local/ampache/plex/
+    
+    Alias /: /var/local/ampache/plex/
+    
+    <Directory "/var/local/ampache/plex/">
+        Options Indexes FollowSymLinks MultiViews
+        AllowOverride all
+            Order allow,deny
+        Allow from all
+    </Directory>
+</VirtualHost>
+```
+ * Access control and XML-API must be enabled
+ * Plex users are linked to Ampache users based on e-mail address. Setup correctly your user email address or disable this feature in the following management interface.
+ * Administrate and publish the server to myPlex with http://localhost:32400/web
