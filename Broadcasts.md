@@ -15,6 +15,9 @@ ProxyPassReverse /ws ws://127.0.0.1:8100 retry=0
 ProxyRequests off
 ProxyTimeout 15
 ```
+
+Be aware that wstunnel mod isn't available yet in most distribution as a stable package.
+You can also temporary open the binding port (8100 here) to internet access and use it directly, but it will not pass most http proxy.
 ## General configuration
 
 ### Apache settings
