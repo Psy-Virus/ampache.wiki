@@ -21,7 +21,7 @@ You can also temporary open the binding port (8100 here) to internet access and 
 ## General configuration
 See http://socketo.me/docs/deploy#serverconfiguration
 
-### Apache settings
+### Ampache settings
 websocket_address = "ws://localhost/ws"
 
 ### Run
