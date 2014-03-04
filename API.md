@@ -39,6 +39,7 @@ location /rest/ {
 ```
 
  * Access control and XML-API must be enabled
+ * PHP cUrl mod is highly recommended
  * To not break few clients, Authorization header should be passed (some Apache module can remove this header for security reason). To be sure, please add the following directive in your Apache configuration : ``SetEnvIf Authorization "(.*)" HTTP_AUTHORIZATION=$1``
 
 Once these prerequisites matched, the best test is to open http://localhost/ampache/rest/ping.view page with your browser and see the output.
@@ -70,5 +71,6 @@ Your Ampache server can be accessed through Plex API but there is some prerequis
 </VirtualHost>
 ```
  * Access control and XML-API must be enabled
+ * PHP cUrl mod must be installed
  * Plex users are linked to Ampache users based on e-mail address. Setup correctly your user email address or disable this feature in the following management interface.
  * Administrate and publish the server to myPlex with http://localhost:32400/web
