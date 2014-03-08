@@ -8,7 +8,7 @@ Although Ampache uses `set_time_limit(0)` to attempt to override the PHP executi
 
 ### Catalog update throw *Got a packet bigger than 'max_allowed_packet' bytes* sometimes when I gather album arts?
 
-Ampache save cover art to the database. If your cover art has big size, MySQL query will fail because it exceed the maximal packet size allowed for query. You have to change the cover art to a smaller one, or increase *max_allowed_packet* setting in php.ini.
+Ampache save cover art to the database. If your cover art has big size, MySQL query will fail because it exceed the maximal packet size allowed for query. You have to change the cover art to a smaller one, or increase *max_allowed_packet* setting in mysql settings.
 
 ### Albums with the same title are being displayed as a single album?
 
