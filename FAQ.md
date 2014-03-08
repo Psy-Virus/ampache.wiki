@@ -6,7 +6,7 @@ The most common cause of memory issues is a file (or files) with corrupt or malf
 
 Although Ampache uses `set_time_limit(0)` to attempt to override the PHP execution time limits during long-running processes such as cataloging and streaming, some PHP configurations do not allow runtime overrides. If possible you should update your PHP configuration and increase the global limits or enable run-time overrides. Don't panic if Ampache halts in the middle of a catalog action. You do not need to delete the catalog and start over, simply run the same process again and Ampache will pick up where it left off.
 
-### Catalog update throw *Got a packet bigger than 'max_allowed_packet' bytes* simetimes when I gather album arts?
+### Catalog update throw *Got a packet bigger than 'max_allowed_packet' bytes* sometimes when I gather album arts?
 
 Ampache save cover art to the database. If your cover art has big size, MySQL query will fail because it exceed the maximal packet size allowed for query. You have to change the cover art to a smaller one, or increase *max_allowed_packet* setting in php.ini.
 
