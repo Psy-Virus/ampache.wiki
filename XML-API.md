@@ -7,6 +7,7 @@ If you have any questions or requests for this API please submit a [Feature Requ
 
 ## Sending Handshake Request
 
+### User / Password
 The handshake is a combination of the following three things
 
   * Encoded Passphrase
@@ -25,7 +26,17 @@ Once you've generated the encoded call the following URL _localhost/ampache is t
 
 `http://localhost/ampache/server/xml.server.php?action=handshake&auth=$passphrase&timestamp=$time&version=350001&user=vollmerk`
 
-If your Password, IP and Username match a row in the Access List the following will be returned.
+### Api Key
+
+ * API Key
+
+The key that must be passed to Ampache is the API Key generated for a specific user (none by default). Then call the following URL _localhost/ampache is the location of your Ampache installation_
+
+`http://localhost/ampache/server/xml.server.php?action=handshake&auth=$apikey
+
+
+
+If your authenticated User and IP match a row in the Access List the following will be returned.
 ```xml
   <root>
       <auth>AUTHENTICATION TOKEN</auth>
