@@ -34,7 +34,7 @@ The key that must be passed to Ampache is the API Key generated for a specific u
 
 `http://localhost/ampache/server/xml.server.php?action=handshake&auth=$apikey
 
-
+### Result
 
 If your authenticated User and IP match a row in the Access List the following will be returned.
 ```xml
