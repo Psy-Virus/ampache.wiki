@@ -53,10 +53,10 @@ All methods must be passed as action=METHODNAME. All methods except the handshak
 
 ### Non-Data Methods
   * handshake
-    * timestamp (Timestamp used in seed of password hash)
-    * auth (Timestamp . Password SHA hash)
+    * timestamp (Timestamp used in seed of password hash. Required if login/password authentication)
+    * auth (Timestamp . Password SHA hash) OR (API Key)
     * version (API Version that the application understands)
-    * username 
+    * username (Required if login/password authentication)
   * ping
     * auth (Session ID is optional) returns version information and extends the session if passed 
   * url_to_song
@@ -103,6 +103,17 @@ All methods must be passed as action=METHODNAME. All methods except the handshak
     * filter (UID of playlist, returns playlist XML)
   * playlist_songs
     * filter (UID of Playlist, returns song XML)
+  * playlist_create
+    * name (Playlist name)
+    * type (Playlist type [public|private]. Optional)
+  * playlist_delete
+    * filter (UID of playlist)
+  * playlist_add_song
+    * filter (UID of playlist)
+    * song (UID of song to add to playlist)
+  * playlist_remove_song
+    * filter (UID of playlist)
+    * track (Track number to remove from playlist)
   * search_songs
     * filter (Value is Alpha Match for Song Title, Artist Name, Album Name, Genre Name returns song XML)
   * videos
@@ -110,6 +121,8 @@ All methods must be passed as action=METHODNAME. All methods except the handshak
     * exact (Boolean, if true filter is exact rather then fuzzy)
   * video
     * filter (UID of video, returns video XML)
+  * stats
+    * type (Type of album stats to retrieve [newest|highest|frequent|recent|flagged|random])
 ### Control Methods
   * localplay
     * command 
