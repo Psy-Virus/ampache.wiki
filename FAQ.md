@@ -30,3 +30,8 @@ You can temporarily disable authentication and reset the password. To do this, y
 Don't forget to change them back after you've used the admin panel to reset the password!
 
 Another option is to create a new admin account using the [command line tools](CLI)
+
+### Ampache / Ampache Doped, what is the difference?
+
+Today, none.
+Ampache Doped was a fork of Ampache during few months but was merged to Ampache in April 2014.

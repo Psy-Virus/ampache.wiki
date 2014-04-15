@@ -5,9 +5,9 @@ This document assumes that you have installed and configured all prerequisites l
 
 ## Download
 
-Release tarballs are available [here](https://github.com/ampache-doped/ampache/tags). Depending on the feature and how recently it's changed, support might only be available for git HEAD.
+Release tarballs are available [here](https://github.com/ampache/ampache/tags). Depending on the feature and how recently it's changed, support might only be available for git HEAD.
 
-Management of your deployment can be much easier if you use a git checkout rather than a tarball: [git HEAD](https://github.com/ampache-doped/ampache/archive/master.tar.gz).
+Management of your deployment can be much easier if you use a git checkout rather than a tarball: [git HEAD](https://github.com/ampache/ampache/archive/master.tar.gz).
 
 ## Emplacement
 
@@ -15,11 +15,11 @@ Whichever method you choose, place the extracted source tree somewhere served by
 
 #### git checkout example (Gentoo)
     cd /var/www/localhost/htdocs
-    git clone https://github.com/ampache-doped/ampache.git
+    git clone https://github.com/ampache/ampache.git
 
 #### tarball example (Fedora)
     cd /var/tmp
-    wget https://github.com/ampache-doped/ampache/archive/master.tar.gz
+    wget https://github.com/ampache/ampache/archive/master.tar.gz
     tar -xvzf master.tar.gz
     mv master /var/www/html/ampache
 
