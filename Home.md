@@ -13,7 +13,7 @@
 ## Configuration
  * [Basic configuration](wiki/Basic)
   * [Access Control Lists](wiki/ACL)
-  * [Ampache Remote catalogs](wiki/XML-RPC)
+  * [Ampache Remote catalogs](wiki/API-RPC)
   * [LDAP Authentication](wiki/LDAP)
   * [Using the API](wiki/API)
   * [Command Line Tools](wiki/CLI)
