@@ -7,7 +7,7 @@
 
   * [Web Player](WebPlayer) (HTML5 and/or Flash web players) (embedded or popup)
   * [Subsonic Backend](SubsonicBackend) (any subsonic client can play Ampache content transparently)
-  * [Plex Backend](PlexBackend) (works only with servers without MyPlex authentication)
+  * [Plex Backend](PlexBackend)
   * [Localplay for Httpq/MPD/VLC/XBMC](Localplay), [Stream](Stream), [Democratic](Democratic)
   * [Live streams/Radio](LiveStream)
   * [Subsonic remote catalog](SubsonicCatalog) (you can import musics coming from an existing Subsonic instance)
