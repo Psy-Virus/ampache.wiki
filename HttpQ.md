@@ -5,7 +5,7 @@ HttpQ is a protocol for remote controlling a music player over a network. You ca
 ## Getting HttpQ
 The standard version of HttpQ does not work with Ampache. As there haven't been any updates from the upstream the Ampache developers have made the unnecessary modifications and maintain their own copy of HttpQ. You may download the version which works with Ampache below. 
 
-  * [HttpQ-Ampache](https://github.com/ampache/ampache/releases/download/3.7.0/httpq-ampache.zip). Unpatched HttpQ version on [SourceForge](http://sourceforge.net/projects/httpq/files/httpq/v3.1/)
+  * [HttpQ-Ampache](https://github.com/ampache/ampache/releases/download/3.6-alpha6/httpq-ampache.zip). Unpatched HttpQ version on [SourceForge](http://sourceforge.net/projects/httpq/files/httpq/v3.1/)
 
 ## Installing and Configuring HttpQ
 HttpQ is a standard WinAmp plugin, simply extract the above zip file and then put the .dll file in your winamp plugins directory and start winamp. To configure the plugin open up your winamp preferences and look under _Plug-ins_ then _General Purpose_ You should see something to the effect of **Winamp httpQ plugin Ampache Edition v3.1**. Select it and click configure. A dialog box should pop up, the important settings are the password, IP Address and Port. These must be exactly matched when creating the localplay instance in Ampache. 
