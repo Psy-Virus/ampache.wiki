@@ -1,7 +1,8 @@
 # Catalog
 ## Creating a Catalog
 
-Catalogs are the core of Ampache. They are a logical container for all of your music files and other records. There are two main types of catalogs currently in Ampache, Remote and Local. [Remote catalogs](XML-RPC) are only for use with XML-RPC and reference other Ampache servers. Local catalogs reference a base directory on the local file system of the server. To create your first Catalog login to Ampache as an administrator and go to the Admin Menu and click on _Add a Catalog_
+Catalogs are the core of Ampache. They are a logical container for all of your music files and other records. There are two main types of catalogs currently in Ampache, Remote and Local. [Remote catalogs](XML-RPC) are only for use with XML-RPC and reference other Ampache servers. Local catalogs reference a base directory on the local file system of the server. To create your first Catalog login to Ampache as an administrator and go to the Admin Menu and click on _Add a Catalog_.
+Starting with 3.7.0, Ampache now support more Remote catalog type in addition to XML-RPC. You can use a SubSonic server, a Dropbox folder or your SoundCloud account as a remote catalog for Ampache.
 
 ## Local Catalog Settings
 
@@ -74,3 +75,4 @@ You can also use a varity of external tools to autmatically check and repair you
 ### Invalid Characters in Filenames
 
 As of 3.4-Beta2 Ampache forces the filenames of the files being added to the catalog to contain only characters from the character set defined in the _/config/ampache.cfg.php_ under site_charset. If some of your files are not cataloging correctly and are reporting a Charset error you can either rename them manually or use the provided script in /bin, **fix_filenames.inc**.
+3.7.0 added a new optional setting lc_charset that allow you to define a local charset in use in your file system (mainly for Windows reasons). Ampache will try to convert lc_charset filename to site_charset automatically. Be aware that this could result to symbol noise if the conversion fail.
