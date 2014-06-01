@@ -72,6 +72,7 @@ All methods must be passed as action=METHODNAME. All methods except the handshak
     * auth (Session ID is optional) returns version information and extends the session if passed 
   * url_to_song
     * url (Full Ampache URL from server, translates back into a song XML)
+
 ### Data Methods
   * artists
     * filter (Value is Alpha Match for returned results, may be more then one letter/number)
