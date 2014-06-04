@@ -37,13 +37,20 @@ server {
    root PATH;
    index index.php;
 
+   # Rewrite rule for Subsonic backend
    if ( !-d $request_filename ) {
       rewrite ^/rest/(.*).view$ /rest/index.php?action=$1 last;
       rewrite ^/rest/fake/(.+)$ /play/$1 last;
    }
 
+   # Rewrite rule for Plex backend
    if ( !-d $request_filename ) {
       rewrite ^/plex/(.*)$ /plex/index.php?action=$1 last;
+   }
+
+   # Rewrite rule for Channels
+   if (!-d $request_filename){
+      rewrite ^/channel/([0-9]+)/(.*)$ /channel/index.php?channel=$1&target=$2 last;
    }
 
    location /rest {
@@ -76,6 +83,16 @@ server {
 
    location ~ ^/.*.php {
     # PHP config...
+   }
+
+   # Rewrite rule for WebSocket
+   location /ws {
+    rewrite ^/ws/(.*) /$1 break;
+    proxy_http_version 1.1;
+    proxy_set_header Upgrade $http_upgrade;
+    proxy_set_header Connection "upgrade";
+    proxy_set_header Host $host;
+    proxy_pass http://127.0.0.1:8100/;
    }
 }
 ```
