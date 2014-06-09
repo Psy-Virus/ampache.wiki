@@ -20,6 +20,7 @@ Client Name | Operating Systems | Description
 [Amarok](http://amarok.kde.org/) | Linux / Windows / MAC | A 'Connected' Music player
 [Viridian](http://viridian.daveeddy.com/) | Linux | A dedicated Ampache player for Linux
 [Rhythmbox](https://code.google.com/p/rhythmbox-ampache/) | Linux | Ampache plugin for [Rhythmbox](http://projects.gnome.org/rhythmbox/)
+[Tomahawk](http://www.tomahawk-player.org/) | Linux / Windows / MAC | Another 'Connected' Music player
 [Coherence](http://coherence-project.org/) | Linux / Windows | UPnP/DLNA Server
 [Amdroid](https://play.google.com/store/apps/details?id=com.sound.ampache) | Android | Official Ampache player for Android
 [Ampache.Net](https://play.google.com/store/apps/details?id=johnmooreampachenet.johnmooreampachenet) | Android | Another Ampache player for Android, more up to date.
