@@ -53,6 +53,9 @@ server {
       rewrite ^/channel/([0-9]+)/(.*)$ /channel/index.php?channel=$1&target=$2 last;
    }
 
+   # Beautiful URL Rewriting
+   rewrite ^/play/ssid/(\w+)/type/(\w+)/oid/([0-9]+)/uid/([0-9]+)/name/(.*)$ /play/index.php?ssid=$1&type=$2&oid=$3&uid=$4&name=$5 last;
+
    location /rest {
       limit_except GET POST {
          deny all;
