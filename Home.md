@@ -1,4 +1,6 @@
-![DE_de](images/lang/DE_de.png)
+## Language
+English [Deutsch](wiki/lang/de/Home)
+
 ## Information
 
 * [About](wiki/About)
