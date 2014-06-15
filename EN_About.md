@@ -5,7 +5,7 @@
 
 ## Few functionalities...
 
-  * [Web Player](EN_WebPlayer) (HTML5 and/or Flash web players) (embedded or popup)
+  * [Web Player](EN_Web-Player) (HTML5 and/or Flash web players) (embedded or popup)
   * [Subsonic Backend](EN_SubsonicBackend) (any subsonic client can play Ampache content transparently)
   * [Plex Backend](EN_PlexBackend)
   * [Localplay for Httpq/MPD/VLC/XBMC](EN_Localplay), [Stream](EN_Stream), [Democratic](EN_Democratic)
