@@ -1,5 +1,5 @@
 ## Language
-[English](EN_Home) | [Deutsch](DE_Home)
+English | [Deutsch](DE_Home)
 :--: | :--:
 
 ## Information
