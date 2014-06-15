@@ -1,6 +1,3 @@
-## Language
-English [Deutsch](wiki/lang/de/Home)
-
 ## Information
 
 * [About](wiki/About)
