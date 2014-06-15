@@ -1,0 +1,43 @@
+## Information
+
+* [About](wiki/About)
+* [Frequently Asked Questions](wiki/FAQ)
+* [Screenshots](https://ampache.github.io/#preview)
+* [Troubleshooting](wiki/Troubleshooting)
+
+## Installation
+ * [General installation](wiki/Installation)
+ * [Building your first Catalog](wiki/Catalog)
+ * [Upgrading Ampache](wiki/Upgrade)
+ * [Clients list](wiki/Clients)
+
+## Configuration
+ * [Basic configuration](wiki/Basic)
+  * [Access Control Lists](wiki/ACL)
+  * [Ampache Remote catalogs](wiki/API-RPC)
+  * [LDAP Authentication](wiki/LDAP)
+  * [Using the API](wiki/API)
+  * [Command Line Tools](wiki/CLI)
+ * [Transcoding](wiki/Transcoding)
+ * [Localplay](wiki/Localplay)
+  * [MPD](wiki/MPD)
+  * [HttpQ](wiki/HttpQ)
+  * [VLC](wiki/VLC)
+ * [Democratic Playback](wiki/Democratic)
+ * [Web player](wiki/Web-Player)
+ * [Missing Albums](wiki/Missing-Albums)
+ * [Channels](wiki/Channels)
+ * [Broadcasts](wiki/Broadcasts)
+ * [UPnP / DLNA](wiki/Coherence)
+
+## Theming
+ * [Theming Ampache](wiki/Themes)
+ * [3nd party themes](https://github.com/ampache/ampache-contrib/tree/master/themes)
+
+## Development
+ * [Coding Standards](wiki/Coding-Standards)
+ * [Code Philosophy](wiki/Code-Philosophy)
+ * [Localplay API](wiki/Localplay-API)
+ * [XML API Documentation](wiki/XML-API)
+ * [Translating Ampache](https://github.com/ampache/ampache/blob/master/locale/base/TRANSLATIONS)
+ 

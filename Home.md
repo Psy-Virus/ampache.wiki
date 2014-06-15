@@ -1,4 +1,4 @@
-## Information
+## Information		![DE_de](images/lang/DE_de.png)(wiki/lang/DE_de/Home)
 
 * [About](wiki/About)
 * [Frequently Asked Questions](wiki/FAQ)
