@@ -4,7 +4,7 @@
 
 
 
-## Few functionalities...
+## Einige Funktionen...
   * [Webplayer](WebPlayer_de) (HTML5 und/oder Flash Webplayer) (Eingebettet oder als PopUp)
   * [Subsonic Backend](SubsonicBackend_de) (Du kannst Inhalte, bereitgestellt von Ampache, mit jedem Subsonic Client wiedergeben)
   * [Plex Backend](API_de#plex-api)
