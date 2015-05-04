@@ -1,50 +1,50 @@
-### Language
+### Sprache
 
 [English](Home) | Deutsch
 :--: | :--:
 
-## Information
+## Informationen
 
 * [Über](About_de)
 * [Häufig gestellte Fragen](FAQ_de)
 * [Screenshots](https://ampache.github.io/#preview)
-* [Troubleshooting](Troubleshooting_de)
+* [Problembehandlung](Troubleshooting_de)
 
 ## Installation
- * [General installation](wiki/Installation)
- * [Building your first Catalog](wiki/Catalog)
- * [Upgrading Ampache](wiki/Upgrade)
- * [Clients list](wiki/Clients)
+ * [Grundlegende Installation](wiki/Installation_de)
+ * [Erstelle Deinen ersten Katalog](wiki/Catalog_de)
+ * [Ampache aktualisieren](wiki/Upgrade_de)
+ * [Liste von Clientprogrammen](wiki/Clients_de)
 
-## Configuration
- * [Basic configuration](wiki/Basic)
-  * [Access Control Lists](wiki/ACL)
-  * [Ampache Remote catalogs](wiki/API-RPC)
-  * [LDAP Authentication](wiki/LDAP)
-  * [Using an API (Ampache, Subsonic, Plex, UPnP, DAAP, WebDAV)](wiki/API)
-  * [Command Line Tools](wiki/CLI)
- * [Transcoding](wiki/Transcoding)
- * [Localplay](wiki/Localplay)
-  * [MPD](wiki/MPD)
-  * [HttpQ](wiki/HttpQ)
-  * [VLC](wiki/VLC)
-  * [Kodi](wiki/Kodi)
-  * [UPnP](wiki/UPnP Controller)
- * [Democratic Playback](wiki/Democratic)
- * [Web player](wiki/Web-Player)
- * [Missing Albums](wiki/Missing-Albums)
- * [Channels](wiki/Channels)
- * [Broadcasts](wiki/Broadcasts)
- * [Coherence (3rd party UPnP / DLNA server)](wiki/Coherence)
+## Konfiguration
+ * [Grundlegende Konfiguration](wiki/Basic_de)
+  * [Zugriffskontrolllisten](wiki/ACL_de)
+  * [Ampache Remotekataloge](wiki/API-RPC_de)
+  * [LDAP Authentifizierung](wiki/LDAP_de)
+  * [Benutzung der APIs: (Ampache, Subsonic, Plex, UPnP, DAAP, WebDAV)](wiki/API_de)
+  * [Kommandozeilen Tools](wiki/CLI_de)
+ * [Transcodieren](wiki/Transcoding_de)
+ * [Lokale Wiedergabe](wiki/Localplay_de)
+  * [MPD](wiki/MPD_de)
+  * [HttpQ](wiki/HttpQ_de)
+  * [VLC](wiki/VLC_de)
+  * [Kodi](wiki/Kodi_de)
+  * [UPnP](wiki/UPnP Controller_de)
+ * [Gemeinsame Wiedergabe](wiki/Democratic_de)
+ * [Web-Player](wiki/Web-Player_de)
+ * [Vermisste Alben](wiki/Missing-Albums_de)
+ * [Kanäle](wiki/Channels_de)
+ * [Broadcasts](wiki/Broadcasts_de)
+ * [Coherence (Drittanbieter UPnP / DLNA Server)](wiki/Coherence_de)
 
-## Theming
- * [Theming Ampache](wiki/Themes)
- * [3nd party themes](https://github.com/ampache/ampache-contrib/tree/master/themes)
+## Gestaltung
+ * [Ampache gestalten](wiki/Themes_de)
+ * [Drittanbieter Themes](https://github.com/ampache/ampache-contrib/tree/master/themes)
 
-## Development
- * [Coding Standards](wiki/Coding-Standards)
- * [Code Philosophy](wiki/Code-Philosophy)
- * [Localplay API](wiki/Localplay-API)
- * [XML API Documentation](wiki/XML-API)
- * [Translating Ampache](https://github.com/ampache/ampache/blob/master/locale/base/TRANSLATIONS)
+## Entwicklung
+ * [Coding Standards](wiki/Coding-Standards_de)
+ * [Code Philosophie](wiki/Code-Philosophy_de)
+ * [Localplay API](wiki/Localplay-API_de)
+ * [XML API Dokumentation](wiki/XML-API_de)
+ * [Ampache übersetzen](https://github.com/ampache/ampache/blob/master/locale/base/TRANSLATIONS)
  
