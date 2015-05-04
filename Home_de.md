@@ -1,3 +1,8 @@
+### Language
+
+[English](Home) | Deutsch
+:--: | :--:
+
 ## Information
 
 * [About](wiki/About)
