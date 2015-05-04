@@ -1,4 +1,5 @@
-## Information
+
+## Information ![English](wiki/images/lng_en.png)![Deutsch](wiki/images/lng_de.png)
 
 * [About](wiki/About)
 * [Frequently Asked Questions](wiki/FAQ)
