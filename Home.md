@@ -1,5 +1,9 @@
+### Language
 
-## Information ![English](wiki/images/lng_en.png)![Deutsch](wiki/images/lng_de.png)
+English | [Deutsch](Home_de)
+:--: | :--:
+
+## Information
 
 * [About](wiki/About)
 * [Frequently Asked Questions](wiki/FAQ)
