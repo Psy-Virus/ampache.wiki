@@ -5,10 +5,10 @@
 
 ## Information
 
-* [About](wiki/About)
-* [Frequently Asked Questions](wiki/FAQ)
+* [Über](About_de)
+* [Häufig gestellte Fragen](FAQ_de)
 * [Screenshots](https://ampache.github.io/#preview)
-* [Troubleshooting](wiki/Troubleshooting)
+* [Troubleshooting](Troubleshooting_de)
 
 ## Installation
  * [General installation](wiki/Installation)
