@@ -1,11 +1,14 @@
-### I'm getting errors about memory limits being reached / out of memory?
+### Ich habe Fehler darüber, dass Speicherlimits erreicht wurden oder dass kein Speicher mehr zur Verfügung steht.
 
-The most common cause of memory issues is a file (or files) with corrupt or malformed tags.  Enable logging to find the file causing the issue.
-This could also happen because your php setting memory limit is too low. You should check your php.ini `memory_limit` setting and maybe increase its value.
+Die häufigste Ursache von Speicherproblemen ist beispielsweise eine Datei mit einem defekten Tag. Aktiviere die Erstellung von Log Dateien um die Datei, die die Fehler verursacht zu finden.
+Natürlich kann dieser Fehler auch auftreten, wenn das Speicherlimit in Deinen PHP Einstellungen zu niedrig angesetzt sind. Checke die `memory_limit` Option und erhöhe sie eventuell.
 
-### I'm getting errors about execution time-outs?
+### Ich habe Fehler über Zeitüberschreitungen bei der Ausführung.
 
 Although Ampache uses `set_time_limit(0)` to attempt to override the PHP execution time limits during long-running processes such as cataloging and streaming, some PHP configurations do not allow runtime overrides. If possible you should update your PHP configuration and increase the global limits or enable run-time overrides. Don't panic if Ampache halts in the middle of a catalog action. You do not need to delete the catalog and start over, simply run the same process again and Ampache will pick up where it left off.
+
+
+
 
 ### Catalog update throw *Got a packet bigger than 'max_allowed_packet' bytes* sometimes when I gather album arts?
 
