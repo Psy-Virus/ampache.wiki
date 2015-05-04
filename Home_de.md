@@ -1,6 +1,6 @@
 ### Sprache
 
-[English](Home) | Deutsch
+[Englisch](Home) | Deutsch
 :--: | :--:
 
 ## Informationen
