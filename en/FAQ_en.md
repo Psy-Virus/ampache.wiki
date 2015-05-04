@@ -1,6 +1,7 @@
-### I'm getting errors about memory limits being reached?
+### I'm getting errors about memory limits being reached / out of memory?
 
 The most common cause of memory issues is a file (or files) with corrupt or malformed tags.  Enable logging to find the file causing the issue.
+This could also happen because your php setting memory limit is too low. You should check your php.ini `memory_limit` setting and maybe increase its value.
 
 ### I'm getting errors about execution time-outs?
 
@@ -12,9 +13,7 @@ Ampache save cover art to the database. If your cover art has big size, MySQL qu
 
 ### Albums with the same title are being displayed as a single album?
 
-This is a known limitation; the alternative is for Various Artist albums to display as multiple albums, which is unacceptable. If your files are tagged with the correct year this will help cut down on the frequency of occurrence, but not 100%.  There is no way for Ampache to programmatically determine from the standard raw metadata whether "John Farnham, Greatest Hits, 1987" and "Richard Marx, Greatest Hits, 1987" are genuinely supposed to be separate albums or not, since ID3 (for instance) doesn't encode a concept of "Album Artist" which we could key on. Even if it did, it still wouldn't be 100%; I have seen cases where an album and an EP by the same title were released in the same year by the same artist.
-
-All supported versions now have an additional constraint based on unique IDs from MusicBrainz metadata that will split them correctly if the albums were tagged using a tagger that writes the MBIDs to the file (such as [Picard](http://musicbrainz.org/doc/PicardTagger)).
+This is a known limitation; the alternative is for Various Artist albums to display as multiple albums, which is unacceptable. If your files are tagged with the correct "Album Artist" this will help cut down on the frequency of occurrence, but not 100%.  There is no way for Ampache to programmatically determine from the standard raw metadata whether "John Farnham, Greatest Hits, 1987" and "Richard Marx, Greatest Hits, 1987" are genuinely supposed to be separate albums. Ampache now (version >= 3.7.0) have an additional constraint based on unique IDs from MusicBrainz metadata that will split them correctly if the albums were tagged using a tagger that writes the MBIDs to the file (such as [Picard](http://musicbrainz.org/doc/PicardTagger) or [Beets](http://beets.radbox.org)).
 
 ### Is there any way to browse songs based on the underlying directory structure?
 
@@ -30,6 +29,19 @@ You can temporarily disable authentication and reset the password. To do this, y
 Don't forget to change them back after you've used the admin panel to reset the password!
 
 Another option is to create a new admin account using the [command line tools](CLI)
+
+### Unable to get transcoding working?
+
+You can check first logs to see if there's an error you could resolve by yourself. Otherwise, you can try to execute the transcoding command manually to see if it's working outside Ampache.
+
+Example:
+```
+    2015-02-07 10:27:08 [admin] (stream) -> Transcode command: avconv -i '/music/song.flac' -vn -b:a 32K -c:a libmp3lame -f mp3 pipe:1
+    2015-02-07 10:27:08 [admin] (play) -> Stream ended at 0 (0) bytes out of
+```
+
+For ubuntu, you may have to install ``sudo apt-get install ubuntu-restricted-extras`` to get proprietary codecs to work.
+
 
 ### Ampache / Ampache Doped, what is the difference?
 

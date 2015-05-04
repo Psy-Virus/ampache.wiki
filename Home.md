@@ -1,47 +1,45 @@
-### Language
-English | [Deutsch](DE_Home)
-:--: | :--:
-
 ## Information
 
-* [About](EN_About)
-* [Frequently Asked Questions](EN_FAQ)
+* [About](wiki/About)
+* [Frequently Asked Questions](wiki/FAQ)
 * [Screenshots](https://ampache.github.io/#preview)
-* [Troubleshooting](EN_Troubleshooting)
+* [Troubleshooting](wiki/Troubleshooting)
 
 ## Installation
- * [General installation](EN_Installation)
- * [Building your first Catalog](EN_Catalog)
- * [Upgrading Ampache](EN_Upgrade)
- * [Clients list](EN_Clients)
+ * [General installation](wiki/Installation)
+ * [Building your first Catalog](wiki/Catalog)
+ * [Upgrading Ampache](wiki/Upgrade)
+ * [Clients list](wiki/Clients)
 
 ## Configuration
- * [Basic configuration](EN_Basic)
-  * [Access Control Lists](EN_ACL)
-  * [Ampache Remote catalogs](EN_API-RPC)
-  * [LDAP Authentication](EN_LDAP)
-  * [Using the API](EN_API)
-  * [Command Line Tools](EN_CLI)
- * [Transcoding](EN_Transcoding)
- * [Localplay](EN_Localplay)
-  * [MPD](EN_MPD)
-  * [HttpQ](EN_HttpQ)
-  * [VLC](EN_VLC)
- * [Democratic Playback](EN_Democratic)
- * [Web player](EN_Web-Player)
- * [Missing Albums](EN_Missing-Albums)
- * [Channels](EN_Channels)
- * [Broadcasts](EN_Broadcasts)
- * [UPnP / DLNA](EN_Coherence)
+ * [Basic configuration](wiki/Basic)
+  * [Access Control Lists](wiki/ACL)
+  * [Ampache Remote catalogs](wiki/API-RPC)
+  * [LDAP Authentication](wiki/LDAP)
+  * [Using an API (Ampache, Subsonic, Plex, UPnP, DAAP, WebDAV)](wiki/API)
+  * [Command Line Tools](wiki/CLI)
+ * [Transcoding](wiki/Transcoding)
+ * [Localplay](wiki/Localplay)
+  * [MPD](wiki/MPD)
+  * [HttpQ](wiki/HttpQ)
+  * [VLC](wiki/VLC)
+  * [Kodi](wiki/Kodi)
+  * [UPnP](wiki/UPnP Controller)
+ * [Democratic Playback](wiki/Democratic)
+ * [Web player](wiki/Web-Player)
+ * [Missing Albums](wiki/Missing-Albums)
+ * [Channels](wiki/Channels)
+ * [Broadcasts](wiki/Broadcasts)
+ * [Coherence (3rd party UPnP / DLNA server)](wiki/Coherence)
 
 ## Theming
- * [Theming Ampache](EN_Themes)
+ * [Theming Ampache](wiki/Themes)
  * [3nd party themes](https://github.com/ampache/ampache-contrib/tree/master/themes)
 
 ## Development
- * [Coding Standards](EN_Coding-Standards)
- * [Code Philosophy](EN_Code-Philosophy)
- * [Localplay API](EN_Localplay-API)
- * [XML API Documentation](EN_XML-API)
+ * [Coding Standards](wiki/Coding-Standards)
+ * [Code Philosophy](wiki/Code-Philosophy)
+ * [Localplay API](wiki/Localplay-API)
+ * [XML API Documentation](wiki/XML-API)
  * [Translating Ampache](https://github.com/ampache/ampache/blob/master/locale/base/TRANSLATIONS)
  

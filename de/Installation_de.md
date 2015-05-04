@@ -55,6 +55,17 @@ server {
 
    # Beautiful URL Rewriting
    rewrite ^/play/ssid/(\w+)/type/(\w+)/oid/([0-9]+)/uid/([0-9]+)/name/(.*)$ /play/index.php?ssid=$1&type=$2&oid=$3&uid=$4&name=$5 last;
+   rewrite ^/play/ssid/(\w+)/type/(\w+)/oid/([0-9]+)/uid/([0-9]+)/client/(.*)/noscrobble/([0-1])/name/(.*)$ /play/index.php?ssid=$1&type=$2&oid=$3&uid=$4&client=$5&noscrobble=$6&name=$7 last;
+   location /play {
+      if (!-e $request_filename) {
+         rewrite ^/play/art/([^/]+)/([^/]+)/([0-9]+)/thumb([0-9]*)\.([a-z]+)$ /image.php?object_type=$2&object_id=$3&auth=$1;
+         break;
+      }
+
+      rewrite ^/([^/]+)/([^/]+)(/.*)?$ /play/$3?$1=$2;
+      rewrite ^/(/[^/]+|[^/]+/|/?)$ /play/index.php last;
+      break;
+   }
 
    location /rest {
       limit_except GET POST {
@@ -107,19 +118,21 @@ Any potential problems with your PHP installation should show up on this initial
 
 ![Installation screenshot](images/ampache_installation_01.png)
 
-Select a language and press "Start Installation".
+Select a language and press "Start Configuration".
 
 ![Installation screenshot](images/ampache_installation_02.png)
 
-Fill out the form with the database information.
+Check all errors and warnings about your environment.
 
 ![Installation screenshot](images/ampache_installation_03.png)
 
-Fill out the form with the configuration information. You will need to re-enter the database password, it will not be carried over from the previous screen. If PHP is able to write to the config/ directory, you will be able to write out the config file directly from this page. If not, or if you just prefer to do it manually, select "Download" and then copy it into the config/ directory manually.
+Fill out the form with the database information.
 
-![Installation screenshot](images/ampache_installation_04.png)
+![Installation screenshot](images/ampache_installation_04-1.png)
+![Installation screenshot](images/ampache_installation_04-2.png)
 
-Once the config file is in place the two checks on this page should show up in green. The most common issue at this point is attempting to use a blank database password; since this is a crazy thing to do, Ampache's sanity check of the config file will fail.
+Fill out the form with the configuration information if needed (blank database password are not accepted). If PHP is able to write to the config/ directory, you will be able to write out the config file directly from this page. If not, or if you just prefer to do it manually, show File Insight and select "Download" and then copy it into the config/ directory manually.
+You also define on this screen the general Ampache behavior (installation type, transcoding default settings and player backends to enable) ; if you don't know about this at this stage, you can change this settings later in ampache.cfg.php and Ampache preferences.
 
 ![Installation screenshot](images/ampache_installation_05.png)
 

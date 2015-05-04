@@ -19,12 +19,16 @@ Troubleshooting:
 
  * It's possible that an ACL error is an erroneous error message, particularly in regard to Amarok.  Amarok fails because your RPC version is too old, but doesn't report it.  It then attempts to get through the ACL and you get the ACL message not because the ACL itself is failing, but your client cannot connect do to the previous Version Too Old.  Amarok only reports the last error it got, not the first.
 
+## Note about SSL
+Using Ampache over SSL is recommended for security and privacy reasons, but it can be tricky to setup on few clients. If you're using a self-signed certificate or a certificate delivered by a local authority, be sure you can configure your client to ignore invalid certificates or set the root certificate as a trusted authority (see [ubuntu](http://askubuntu.com/questions/73287/how-do-i-install-a-root-certificate) explanation example).
+
 # SubSonic API
 Your Ampache server can be accessed through SubSonic API but there is some prerequisite for that:
  * You must enable _SubSonic Backend_ in System settings.
  * Default configuration is for Apache web server, you have to adapt /rest/.htaccess script for your web server if you're not using Apache
  * Url rewriting Apache mod must be enabled and your Apache configuration must allow configuration override (AllowOverride all).
-If you use Nginx, htaccess is not read. You must add this lines in you VHost file:
+
+If you use Nginx, htaccess files are not read. You must add this lines in your VHost file:
 
 ```nginx
 if ( !-d $request_filename ) {
@@ -38,9 +42,17 @@ location /rest/ {
 }
 ```
 
+The same for lighttpd:
+```lighttpd
+url.rewrite-once = (
+  "^/rest/(([^\?]+)\.view)(\?(.*))?" => "/rest/index.php?ssaction=$2&$4"
+)
+```
+
  * Access control and XML-API must be [enabled](API#enabling-use-of-the-api)
  * PHP cUrl mod is highly recommended
  * To not break few clients, Authorization header should be passed (some Apache module can remove this header for security reason). To be sure, please add the following directive in your Apache configuration : ``SetEnvIf Authorization "(.*)" HTTP_AUTHORIZATION=$1``
+ * Most SubSonic client will request cover thumbnail. To return real thumbnail on the fly, PHP-GD module is recommended.
 
 Once these prerequisites matched, the best test is to open http://localhost/ampache/rest/ping.view page with your browser and see the output.
 You should get the following XML response:
@@ -49,6 +61,7 @@ You should get the following XML response:
     <error code="10" message="Required parameter is missing."/>
 </subsonic-response>
 ```
+If you get successfully this XML message, you can now add your server on a Subsonic client, adding *http://localhost/ampache* as web server url.
 
 # Plex API
 Your Ampache server can be accessed through Plex API but there is some prerequisite for that:
@@ -71,7 +84,88 @@ Your Ampache server can be accessed through Plex API but there is some prerequis
 </VirtualHost>
 ```
  * Access control and XML-API must be enabled
- * *http_host* setting in ampache.cfg.php must be configured
+ * *http_host* setting in ampache.cfg.php must be configured. You should also configure *local_web_path* setting.
  * PHP cUrl mod must be installed
  * Plex users are linked to Ampache users based on e-mail address. Setup correctly your user email address or disable this feature in the following management interface.
  * Administrate and publish the server to myPlex with http://localhost:32400/web
+
+# DAAP API
+Your Ampache server can be accessed through DAAP protocol (iTunes server) but there is some prerequisite for that:
+ * You must enable _DAAP Backend_ in System settings.
+ * Default configuration is for Apache web server, you have to adapt /daap/.htaccess script for your web server if you're not using Apache
+ * Url rewriting Apache mod must be enabled
+ * You have to setup a dedicated Virtual Host for DAAP backend pointing to /daap subdirectory, and listen on port 3689 (recommended). Vhost example:
+```
+<VirtualHost *:3689>
+    DocumentRoot /var/local/ampache/daap/
+    
+    <Directory "/var/local/ampache/daap/">
+        Options Indexes FollowSymLinks MultiViews
+        AllowOverride all
+            Order allow,deny
+        Allow from all
+    </Directory>
+</VirtualHost>
+```
+ * Most DAAP clients only support server auto-discovery.
+  * On Linux: you should setup [Avahi](https://wiki.archlinux.org/index.php/avahi) and add the following `/etc/avahi/services/ampache-daap.service` file:
+ ```xml
+<?xml version="1.0" standalone='no'?>
+<!DOCTYPE service-group SYSTEM "avahi-service.dtd">
+<service-group>
+  <name>Ampache DAAP protocol</name>
+
+  <service>
+    <type>_http._tcp</type>
+    <port>3689</port>
+  </service>
+
+  <service>
+    <type>_daap._tcp</type>
+    <port>3689</port>
+  </service>
+
+  <service>
+    <type>_dacp._tcp</type>
+    <port>3689</port>
+  </service>
+
+  <service>
+    <type>_touch-able._tcp</type>
+    <port>3689</port>
+    <txt-record>txtvers=1</txt-record>
+    <txt-record>OSsi=0x10313</txt-record>
+    <txt-record>CtlN=Ampache</txt-record>
+    <txt-record>Ver=131073</txt-record>
+    <txt-record>DvSv=2305</txt-record>
+    <txt-record>DvTy=iTunes</txt-record>
+    <txt-record>DbId=416D7061636865</txt-record>
+  </service>
+  
+  <service>
+    <type>_rsp._tcp</type>
+    <port>3689</port>
+  </service>
+</service-group>
+```
+  * On Windows: you should run the following commands once Bonjour service installed:
+   * `dns-sd -R Ampache _http._tcp local 3689`
+   * `dns-sd -R Ampache _daap._tcp local 3689`
+   * `dns-sd -R Ampache _dacp._tcp local 3689`
+   * `dns-sd -R Ampache _touch-able._tcp local 3689 txtvers=1 OSsi=0x10313 CtlN=Ampache Ver=131073 DvSv=2305 DvTy=iTunes DbId=416D7061636865`
+   * `dns-sd -R Ampache _rsp._tcp local 3689`
+ * PHP cUrl mod is recommended
+ * DAAP protocol doesn't support multiusers. If you want authentication, you should setup the DAAP password configuration in system settings.
+
+# UPnP / DLNA API
+Your Ampache server can be accessed through UPnP / DLNA API but there is some prerequisite for that:
+ * You must enable _UPnP Backend_ in System settings.
+ * You must also enable _Use beautiful stream url_ in Streaming settings.
+ * PHP Socket mod must be enabled
+ * You should broadcast the server periodically calling `http://localhost/ampache/upnp/?btnSend=Send+SSDP+broadcast` or `php bin/broadcast.inc` with a cron (every 1-2 minutes recommended).
+
+# WebDAV API
+Your Ampache server can be accessed through WebDAV API.
+ * You must enable _WebDAV Backend_ in System settings.
+ * The base address to setup on your client is *http://localhost/ampache/webdav/index.php/*
+ * If *use_auth* is enabled (by default), a basic authentication with your Ampache user/password will be required.
