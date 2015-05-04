@@ -1,23 +1,23 @@
-## Ampache is not...
+## Ampache ist kein...
 
-  * an universal player. Ampache doesn't use codecs. It simply streams the music to your player / web browser. If set up properly, it can convert music on the fly in case you use a player that doesn't read a specific format.  For instance, if your player doesn't support FLAC, Ampache can [Transcode](Transcoding) it on the fly to mp3 or any other format.
+  * universeller Mediaplayer. Ampache dekodiert Dateien nicht selber. Die Medien werden nur an deinen Browser / Mediaplayer gestreamt. In dem Fall, dass dein Player verschiedene Dateiformate nicht abspielen kann, kann Ampache, sofern es richtig eingerichtet ist, Dateien direkt konvertieren (von einem in ein anderes Dateiformat umwandeln).  Falls dein Player beispielsweise das Dateiformat 'FLAC' nicht unterstützt, kann Ampache es 'on the fly' in ein anderes Dateiformat [konvertieren](Transcode_de).
+
 
 
 ## Few functionalities...
-
-  * [Web Player](WebPlayer) (HTML5 and/or Flash web players) (embedded or popup)
-  * [Subsonic Backend](API#subsonic-api) (any subsonic client can play Ampache content transparently)
-  * [Plex Backend](API#plex-api)
-  * [DAAP Backend](API#daap-api)
-  * [UPnP Backend](API#upnp-api)
-  * [Localplay for Httpq/MPD/VLC/XBMC](Localplay), [Stream](Stream), [Democratic](Democratic)
-  * Live streams/Radio
-  * Subsonic remote catalog (you can import musics coming from an existing Subsonic instance)
-  * Dropbox remote catalog
-  * Soundcloud remote catalog
-  * Another Ampache instance remote catalog
-  * Get song lyrics from ChartLyrics and LyricsWiki
-  * Import metadata from MusicBrainz
-  * Get similar artists/biography/pictures asynchonously from Last.FM
-  * Transcoding (Live transcoding fully configurable using ffmpeg, avconv, neatokeen or any other command)
+  * [Webplayer](WebPlayer_de) (HTML5 und/oder Flash Webplayer) (Eingebettet oder als PopUp)
+  * [Subsonic Backend](SubsonicBackend_de) (Du kannst Inhalte, bereitgestellt von Ampache, mit jedem Subsonic Client wiedergeben)
+  * [Plex Backend](API_de#plex-api)
+  * [DAAP Backend](API_de#daap-api)
+  * [UPnP Backend](API_de#upnp-api)
+  * [Localplay for Httpq/MPD/VLC/XBMC](Localplay_de), [Stream](Stream_de), [Democratic](Democratic_de)
+  * Livestreams/Radio
+  * [Subsonic Remotekatalog](SubsonicCatalog_de) (Du kannst Musik aus Subsonic importieren)
+  * [Dropbox Remotekatalog](DropboxCatalog_de)
+  * [Soundcloud Remotekatalog](SoundCloudCatalog_de)
+  * [Remotekatalog einer anderen Ampacheinstanz](AmpacheCatalog_de)
+  * Beziehe Sontexte via ChartLyrics und LyricsWiki
+  * Metadaten von Musicbrainz importieren
+  * Ähnliche Interpreten/Biographien/Bilder zusätzlich über Last.FM beziehen
+  * [Transkodieren](Transcode) (Voll konfigurierbares Live-Transkodieren über ffmpeg, avconv, neatokeen oder andere Programme/Kommandos)
   * ...
